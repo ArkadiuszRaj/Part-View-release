@@ -86,8 +86,12 @@ too, `src/view-shell/docs/manifest-interfejsu.md`.
 
 ## Licence
 
-Copyright © 2026 Arkadiusz Raj (hijax_pl). GPL-3.0 (`LICENSE`).
+Copyright © 2024–2026 Arkadiusz Raj. Freeware: free to use, also commercially, and to pass on
+unmodified; no warranty. The full text: [LICENSE](LICENSE); the components of other authors in
+a package and their licences: its THIRD-PARTY-NOTICES.
 
 STEP and IGES are read by [occt-import-js](https://github.com/kovacsv/occt-import-js),
-Open CASCADE Technology compiled to WebAssembly, LGPL-2.1: its source is at that address.
+Open CASCADE Technology compiled to WebAssembly, LGPL-2.1: its source is at that address. It is
+a file of its own in a package (`dist/client/assets/occt-import-js-*.js` and `*.wasm`), which
+the LGPL lets you replace with a build of your own; the freeware licence does not restrict that.
 
