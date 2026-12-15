@@ -27,6 +27,10 @@ The packages are on the [latest release](https://github.com/ArkadiuszRaj/Part-Vi
 | any Linux | `part-viewer-<version>-x86_64.AppImage` | `chmod +x` and run it |
 | macOS (Apple silicon) | `part-viewer-<version>-macos-arm64.tar.gz` | `tar xzf …`, then `./install.sh` in its folder (`--user`: without the password) |
 
+The manual as PDF:
+[Part-View-manual.pdf](https://github.com/ArkadiuszRaj/Part-View-release/releases/latest/download/Part-View-manual.pdf),
+[Part-View-podrecznik.pdf](https://github.com/ArkadiuszRaj/Part-View-release/releases/latest/download/Part-View-podrecznik.pdf).
+
 ## Updates
 
 Part View looks for a newer release by itself and offers it at the bottom right: **Upgrade** fetches it, checks it against the SHA-256 of the release and installs it, **Start the new version** opens the same files in it. **Later** and **Skip this version** keep it as it is. The server fetches it, not the browser (it is not in the browser's downloads). On Windows the installer can replace the files only once the application is closed, so right after the fetch it closes (its other windows too, asked if open), runs `setup.exe /S` and opens the new version; its steps in `%LOCALAPPDATA%\part-viewer\part-viewer-upgrade.log`.
@@ -45,7 +49,7 @@ part-viewer model.3mf --no-open # only the server: open the printed address your
 The manual, with its pictures, is in the program (**Help › Manual**, F1) and here:
 docs/manual.md (Polish: docs/podrecznik.md).
 
-!The window of Part View
+![The window of Part View](img/window.png)
 
 The window follows the interface manifest of the family, version 2.1
 ([in View-Shell](https://github.com/ArkadiuszRaj/View-Shell/blob/main/docs/manifest-interfejsu.md)):
