@@ -25,7 +25,7 @@ The packages are on the [latest release](https://github.com/ArkadiuszRaj/Part-Vi
 | Windows, portable | `part-viewer-<version>-win64.zip` | unzip anywhere, run `part-viewer.exe` |
 | Debian, Ubuntu | `part-viewer_<version>_amd64.deb` | `sudo apt install ./part-viewer_<version>_amd64.deb`; the menu entry, `part-viewer` on the command line |
 | any Linux | `part-viewer-<version>-x86_64.AppImage` | `chmod +x` and run it |
-| macOS (Apple silicon) | `part-viewer-<version>-macos-arm64.tar.gz` | `tar xzf …`, then `./install.sh` in its folder (`--user`: without the password) |
+| macOS (Apple silicon) | `part-viewer-<version>-macos-arm64.zip` | Part View.app: drag it into Applications; not signed by Apple, so the first time System Settings › Privacy & Security › Open Anyway. For the Terminal: `…-macos-arm64.tar.gz` with `./install.sh` |
 
 The manual as PDF:
 [Part-View-manual.pdf](https://github.com/ArkadiuszRaj/Part-View-release/releases/latest/download/Part-View-manual.pdf),
